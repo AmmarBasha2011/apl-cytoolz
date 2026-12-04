@@ -1,0 +1,20 @@
+{
+  "name": "cytoolz",
+  "package": "cytoolz",
+  "version": "1.0.0",
+  "title": "مكتبة cytoolz — مكتبة cytoolz للغة APL للغة APL",
+  "description": "مكتبة cytoolz للغة APL. كلمات عربية للغة APL تلف حزمة cytoolz.",
+  "entry": "cytoolz_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cytoolz"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cytoolz"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cytoolz"
+}
